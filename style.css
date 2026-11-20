@@ -1,0 +1,221 @@
+/* CSS Document */
+
+/*Universal classes*/
+/*keeping seperate for use on multiple pages*/
+body {
+    margin:0px;
+    }
+
+html{
+    font-size:100%;
+    }
+
+.underline{
+    text-decoration:underline;
+    }
+    
+.center{
+    text-align:center;
+    }
+    
+.no-decoration{/*overwrite the underline for the a tag within the logo*/
+    text-decoration:none;
+    color:black;
+    }
+    
+.bold{/*bold class for emphasis*/
+    font-weight:600;
+    }
+    
+.clear{/*clearing class for floats*/
+    clear:both;
+    }
+    
+.btn{/*generic class to add some margin to buttons*/
+    margin-top:4%;
+    margin-bottom:4%;
+    }
+/*Base Colors*/
+
+:root{ /*colors set as variables*/
+  --primary-color: #c7c7c7;
+  --secondary-color:#ffffff;
+  --third-color:#b95d5d;
+  --fourth-color:red;
+  }
+
+    
+/*Header*/
+
+.header-outline{/*header background and outline*/
+    background-color:var(--primary-color);
+    height:100%;
+    width:100%;
+    display:flex;/*flexbox attempt to split the nav bar content to opposite sides*/
+    align-items:center;
+    justify-content:space-between;
+    }
+
+
+.logo-text{/*Logo text within box "PS"*/
+    font-family:'Brush Script MT';
+    font-size:1.4em;
+    margin:0;
+    }
+    
+.red{/*Red S within logo text*/
+    color:var(--fourth-color)
+    }
+    
+.nav-logo{ /*logo background*/
+    background-color:white;
+    border-radius:10px;
+    width:3vw;
+    height:6vh;
+    margin-left:15px;
+    display:flex;/*flexbox attempt to center the logo within the background*/
+    align-items:center;
+    justify-content:center;
+    }
+    
+.nav-bar{/*padding to move the nav list away from the border*/
+    padding-right:2%;
+    }
+
+.nav-list{/*removing the list styling*/
+    list-style-type:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    }
+    
+.nav-list li a{/*styling for the page links*/
+    color:black;
+    display:inline-block;
+    padding:10px;
+    text-decoration:none;
+    font-size:1.5rem;
+    }
+
+.nav-list li a:hover{/*hovering styling for the page links*/
+    text-decoration:underline;
+    color:var(--fourth-color);
+    border: 1px solid black;
+    border-radius:5px;
+    }
+
+.nav-list li a.active{/*displaying which page is active by making that page red*/
+    color:var(--fourth-color);
+    text-decoration:underline;
+    }
+/*Body*/
+
+.hero-text{/*text within the hero image*/
+    text-align:center;
+    color:white;
+    text-decoration:underline;
+    font-size:2rem;
+    padding-top:3.5%;
+    padding-bottom:3.5%;
+    }
+    
+.hero-image{/*image set to background to allow text over it*/
+    background-image:url("Images/hero-image.webp");
+    background-size:cover;
+    background-position:center;
+    height:40vh;
+    width:100%;    
+    }
+    
+.services-header{/*header for the services "Services Provided"*/
+    text-align:center;
+    text-decoration:underline;
+    font-size:2rem;
+    margin-bottom:0;
+    }
+
+.services-container{/*container to contain the 3 box which hold images and links for the other pages*/
+    width:90%;
+    margin-right:auto;
+    margin-left:auto;
+    padding-top:3%;
+    padding-bottom:5%;
+    overflow:auto;
+    }
+
+.services-box{/*boxs within the container sizing and styling*/
+    float:left;
+    width:30%;
+    margin:0 1%;
+    background-color:var(--primary-color);
+    border:1px solid black;
+    border-radius:15%;
+    padding:20px;
+    box-sizing:border-box;
+    text-align:center;
+    }    
+    
+.services-title{/*text within the services box's*/
+    text-align:center;
+    text-decoration:underline;
+    font-size:1.5rem;
+    margin-top:0;
+    }
+
+.services-image img{/*images within the service box's*/
+    width:80%;
+    height:20vh;
+    border-radius:15px;
+    margin-bottom:2vh;
+    }
+
+.servicesbtn{/*btn for services box's*/
+    background-color:var(--third-color);
+    border:1px solid black;
+    font-size:1rem;
+    color:black;
+    padding:4%;
+    border-radius:15px;
+    text-decoration:none;
+    }
+    
+.servicesbtn:hover{/*hover for the service buttons*/
+    background-color:purple;
+    text-decoration:underline;
+    zoom:1.05;
+    }
+
+
+/*Footer*/
+
+.footer-outline{/*footer background and outline*/
+    background-color:var(--primary-color);
+    width:100%;
+    padding:15px 25px 15px 25px;
+    box-sizing:border-box;
+    overflow:auto;
+    }
+
+.footer-text{/*centering the text within the footer*/
+    text-align:center;
+    margin:0;
+    padding:10px 0 10px 0;
+    }
+    
+.footerbtn{/*styling and placement of the footer button*/
+    float:right;
+    background-color:var(--third-color);
+    border:1px solid black;
+    padding:10px 20px;
+    font-size:1rem;
+    color:black;
+    border-radius:50px;
+    text-decoration:none;
+    }
+
+.footerbtn:hover{/*hover interaction for the footer button*/
+    background-color:purple;
+    text-decoration:underline;
+    color:white;
+    zoom:1.05;
+    }
