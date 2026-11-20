@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Pitside Auto</title>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+  <!--header starting-->
+    <header id="header">
+        <div class="header-outline">
+            <!--Basic Logo styled within the CSS page-->
+            <a class="no-decoration" href="index.html">
+                <div class="nav-logo">
+                    <p class="logo-text">P<span class="red">S</span></p>
+                </div>
+            </a>
+            <nav class="nav-bar">
+                <ul class="nav-list">
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="servicing.html">Servicing</a></li>
+                    <li><a href="tires.html">Tires & Tracking</a></li>
+                    <li><a href="detailing.html">Detailing</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!--Where the main content of the page will begin-->
+    <main>
+        <!--main hero image for eye catching material on the front page-->
+        <div class="hero-image">
+            <div class="hero-text">
+                <h1>Welcome to Pitside Auto</h1>
+                <p>Your personal pit crew just call away</p>
+            </div>
+        </div>
+        <!--the services which are provided-->
+        <section>
+            <h2 class="services-header">Services Provided</h2>
+            <div class="services-container">
+                <!--article to split up the services-->
+                <article class="services-box">
+                    <h2 class="services-title">Servicing</h2>
+                    <div>
+                        <picture class="services-image">
+                          <source srcset="images/servicing.webp" type="image/webp">
+                          <img src="images/servicing.jpg" alt="Servicing">
+                        </picture>
+                        <div class="btn">
+                            <a class="servicesbtn" href="servicing.html" target="_blank">Book Servicing here</a>
+                        </div>                    
+                    </div>
+                </article>
+                <!--article to split up the services-->
+                <article class="services-box">
+                    <h2 class="services-title">Tires & Tracking</h2>
+                    <div>
+                        <picture class="services-image">
+                          <source srcset="images/tires.webp" type="image/webp">
+                          <img src="images/tires.jpg" alt="Servicing">
+                        </picture>
+                        <div class="btn">
+                            <a class="servicesbtn" href="tires.html" target="_blank">Book Tires here</a>
+                        </div>                    
+                    </div>
+                </article>
+                <!--article to split up the services-->
+                <article class="services-box">
+                    <h2 class="services-title">Detailing</h2>
+                    <div>
+                        <picture class="services-image">
+                          <source srcset="images/detailing-image.webp" type="image/webp">
+                          <img src="images/detailing-image.jpg" alt="Servicing">
+                        </picture>
+                        <div class="btn">
+                            <a class="servicesbtn" href="detailing.html" target="_blank">Book your detail here</a>
+                        </div>                    
+                    </div>
+                </article>
+                <!--div clear to clear previous floats-->
+                <div class="clear"></div>
+            </div>
+        </section>
+        <footer class="footer-outline">
+            <!--button to return to top of page-->
+            <a class="footerbtn" href="#header">Return to top!</a>
+            <p class="footer-text bold">Copyright &copy; 2026</p>
+            <!--div clear to clear previous floats-->
+            <div class="clear"></div>
+        </footer>
+    </main>
+  </body>
+</html>
