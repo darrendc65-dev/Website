@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Pitside Auto</title>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+  <!--header starting-->
+    <header id="header">
+        <div class="header-outline">
+            <!--Basic Logo styled within the CSS page-->
+            <a class="no-decoration" href="index.html">
+                <div class="nav-logo">
+                    <p class="logo-text">P<span class="red">S</span></p>
+                </div>
+            </a>
+            <nav class="nav-bar">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="servicing.html">Servicing</a></li>
+                    <li><a href="tires.html">Tires & Tracking</a></li>
+                    <li><a href="detailing.html">Detailing</a></li>
+                    <li><a class="active" href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!--Where the main content of the page will begin-->
+    <main>
+        <!--main hero image for eye catching material on the front page-->
+        <div class="hero-image">
+            <div class="hero-text">
+                <h1>Welcome to Pitside Auto</h1>
+                <p>Your personal pit crew just a call away</p>
+            </div>
+        </div>
+        <!--the services which are provided-->
+        <section class="contact-form">
+            <form class="contact-area" method="post" action="mailto:abc@123.com" enctype="text/plain">
+                <fieldset>
+                    <legend>Contact Us</legend>
+                      <div class="personal-position">
+                        <div class="name-form">
+                          <label for="fname">Full Name:</label><br>
+                          <input type="text" id="fname" name="fname" placeholder="John O'Brien"><br>
+                        </div>
+                        <div class="email-form">
+                          <label for="email">Email Address:</label><br>
+                          <input type="text" id="email" name="email" placeholder="123@gmail.com"><br>
+                        </div>
+                      </div>
+                    <div class="clear"></div>
+                      <div class="service-position">
+                        <div class="service-form">
+                          <label for="servicetype">Service Required:</label><br>
+                          <select name="servicetype" id="servicetype">
+                              <option value="servicing" selected="selected">Servicing</option>
+                              <option value="tires">Tires</option>
+                              <option value="detailing">Detailing</option>
+                              <option value="contact">Contact</option>
+                          </select>
+                        </div>
+                        <div class="date-form">
+                          <label for="date">Date:</label><br>
+                          <input type="text" id="date" name="date" placeholder="Date For Booking"><br>
+                        </div>
+                      </div>
+                    <div class="clear"></div>
+                      <div class="service-position">
+                        <div class="customerprev-form">
+                          <label>Have You used our services previously</label><br>
+                            <input name="customer" id="customerY" value="Y" type="radio">
+                            <label for="customerY">Yes</label>
+                            <input name="customer" id="customerN" value="Y" type="radio" checked="checked">
+                            <label for="customerN">No</label>
+                        </div>
+                    </div>
+                    <div class="clear"></div>
+                      <div class="service-position">
+                        <div class="timing-form">
+                          <label>What time's would you be able to attend an appointment</label><br>
+                          <div>
+                            <input name="time" id="morning" value="am" type="checkbox">
+                            <label for="morning">Morning</label>
+                            <input name="time" id="afternoon" value="pm1" type="checkbox">
+                            <label for="afternoon">Afternoon</label>
+                            <input name="time" id="evening" value="pm2" type="checkbox" checked="checked">
+                            <label for="evening">Evening</label>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="clear"></div>
+                    <div class="requests-form">
+                      <label for="requests">Requirements:</label><br>
+                      <textarea id="requests" name="requests" rows="4" cols="50" placeholder="Any special requirements/If ordering tires please list size here"></textarea><br>
+                    </div>
+                    
+                    
+                    <fieldset class="car-details">
+                      <legend>Car Details</legend>
+                      <div class="car-detail-contents">
+                        <label for="car-manu">Manufactuer:</label><br>
+                        <input type="text" id="car-manu" name="car-manu" placeholder="BMW"><br>
+                        <label for="car-model">Model:</label><br>
+                        <input type="text" id="car-model" name="car-model" placeholder="318D"><br>
+                        <label for="car-reg">Car Reg:</label><br>
+                        <input type="text" id="car-reg" name="car-reg" placeholder="08D123"><br>
+                      </div>
+                    </fieldset>
+                    <div class="submitbtn">
+                        <input class="form-submit" type="submit">
+                    </div>
+                </fieldset>
+            </form>
+            <div class="address-location">
+              <div class="address-style">
+                  <h2>Garage Location:</h2>
+                  <p>1st Unit</p>
+                  <p>Monavalley</p>
+                  <p>Tralee</p>
+                  <p>Co.Kerry</p>
+                  <p>V95A70B</p>
+                  <h2>Social Media Links:</h2>
+                  <p><a href="https://www.facebook.com/" target="_blank" class="no-decoration social-link">Facebook</a> |  <a href="https://x.com/?lang=en" target="_blank" class="no-decoration social-link">X</a> |  <a href="https://maps.app.goo.gl/HTtvTNm1x81u2Fym6" target="_blank" class="no-decoration social-link">Google Maps</a>    |  <a href="mailto:t00194333@mymtu.ie" class="no-decoration social-link">Gmail</a></p>
+              </div>
+            </div>
+        </section>
+     </main>
+        <footer class="footer-outline">
+            <!--button to return to top of page-->
+            <p class="footer-text bold">Copyright &copy; 2026</p>
+            <a href="sitemap.html" class="footer-text bold"><p class="footer-text bold">Site Map</p></a>
+            <a class="footerbtn" href="#header">Return to top!</a>
+            <!--div clear to clear previous floats-->
+            <div class="clear"></div>
+        </footer>
+  </body>
+</html>

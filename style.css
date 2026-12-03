@@ -1,6 +1,7 @@
 /* CSS Document */
 
 /*Universal classes*/
+/****************************************************************/ 
 /*keeping seperate for use on multiple pages*/
 body {
     margin:0px;
@@ -35,44 +36,67 @@ html{
     margin-top:4%;
     margin-bottom:4%;
     }
+    
+.no-decoration{
+    text-decoration:none;
+    color:black;
+    }
+    
+.social-link{
+    border:1px solid black;
+    padding:2%;
+    border-radius:15px;
+    background-color:var(--fourth-color);
+    color:white;
+    }
+
+.social-link:hover{
+    text-decoration:underline;
+    color:white;
+    border:1px solid black;
+    background-color:var(--fourth-color);
+    padding:3%;
+    }
+    
 /*Base Colors*/
 
 :root{ /*colors set as variables*/
   --primary-color: #c7c7c7;
   --secondary-color:#ffffff;
   --third-color:#b95d5d;
-  --fourth-color:red;
+  --fourth-color:#EE4B2B;
   }
 
-    
+/****************************************************************/ 
 /*Header*/
-
+/*----!!Previously learned flex in KCFE Software Development course last year somewhat rusty tyring to refresh!!----*/
 .header-outline{/*header background and outline*/
     background-color:var(--primary-color);
-    height:100%;
+    height:10vh;
     width:100%;
     display:flex;/*flexbox attempt to split the nav bar content to opposite sides*/
     align-items:center;
-    justify-content:space-between;
+    justify-content:space-between;/*justifying space between them instead of justifying to a side of the page*/
     }
 
 
 .logo-text{/*Logo text within box "PS"*/
     font-family:'Brush Script MT';
-    font-size:1.4em;
+    font-size:clamp(1em,1.6vw,2rem);/*changed hadnt noticed had a ; instead of a , which cause a inconsistent measurement*/
     margin:0;
     }
     
 .red{/*Red S within logo text*/
-    color:var(--fourth-color)
+    color:var(--fourth-color);
     }
     
 .nav-logo{ /*logo background*/
     background-color:white;
-    border-radius:10px;
+    border-radius:10px;/*round the corners of the border*/
     width:3vw;
     height:6vh;
-    margin-left:15px;
+    margin-left:1.5vw;/*trying to use other forms of measurements*/
+    /*----Previously learned flex in KCFE last year somewhat rusty tyring to refresh----*/
     display:flex;/*flexbox attempt to center the logo within the background*/
     align-items:center;
     justify-content:center;
@@ -83,132 +107,356 @@ html{
     }
 
 .nav-list{/*removing the list styling*/
-    list-style-type:none;
+    list-style-type:none;/*remove decorations from list items*/
+    /*----Previously learned flex in KCFE last year somewhat rusty tyring to refresh----*/
     display:flex;
-    align-items:center;
-    justify-content:center;
+    align-items:center;/*vertical centering of content*/
+    justify-content:center;/*Horizontal centering of content*/
     }
     
 .nav-list li a{/*styling for the page links*/
-    color:black;
-    display:inline-block;
+    color:black;/*change the text color to black*/
+    display:inline-block;/*used previously but had to use w3schools for a refresh on creating the horizontal nav list*/
     padding:10px;
-    text-decoration:none;
-    font-size:1.5rem;
+    text-decoration:none;/*removing the underline from the a tag*/
+    font-size:clamp(1em,1.6vw,2rem);
     }
 
 .nav-list li a:hover{/*hovering styling for the page links*/
     text-decoration:underline;
     color:var(--fourth-color);
     border: 1px solid black;
-    border-radius:5px;
+    border-radius:15px;
     }
 
-.nav-list li a.active{/*displaying which page is active by making that page red*/
+.nav-list li a.active{/*displaying which page is active by marking that page red*/
     color:var(--fourth-color);
     text-decoration:underline;
     }
+    
 /*Body*/
+/****************************************************************/ 
+/*Index.html classes*/
 
 .hero-text{/*text within the hero image*/
-    text-align:center;
-    color:white;
-    text-decoration:underline;
-    font-size:2rem;
+    text-align:center;/*centering the text within the hero image*/
+    color:white;/*text color to white to contrast the background-image*/
+    text-decoration:underline;/*underline it for emphasis*/
+    font-size:clamp(1.5em,2vw,2rem);/*trying to figure out clamp*/
     padding-top:3.5%;
     padding-bottom:3.5%;
     }
     
 .hero-image{/*image set to background to allow text over it*/
-    background-image:url("Images/hero-image.webp");
-    background-size:cover;
-    background-position:center;
-    height:40vh;
-    width:100%;    
+    background-image:url("Images/hero-image.webp");/*Previously used in KCFE*/
+    background-size:cover;/*didnt want the image to end up to small within the hero by using the auto it would of had edges on sides due to the stretching required to fill*/
+    background-position:center;/*center image so the outer edges is cut instead of some of the main content*/
+    height:40vh;/*variable height to suit resizing*/
+    width:100%;/*wanted to use 100% width of the page at all times*/
     }
     
 .services-header{/*header for the services "Services Provided"*/
-    text-align:center;
-    text-decoration:underline;
-    font-size:2rem;
-    margin-bottom:0;
+    text-align:center;/*centering the text*/
+    text-decoration:underline;/*stylising the text with a underline*/
+    font-size:clamp(1em,2vw,2rem);
+    margin-bottom:0;/*remove the margin off the h2*/
     }
 
-.services-container{/*container to contain the 3 box which hold images and links for the other pages*/
-    width:90%;
-    margin-right:auto;
-    margin-left:auto;
+.services-container{/*container to contain the 3 boxs which hold images and links for the other pages*/
+    width:90%;/*setting the max width of the container that contains the 3 boxs*/
+    margin:0 auto;/*setting the side margins to auto to center the container*/
     padding-top:3%;
     padding-bottom:5%;
-    overflow:auto;
+    /*not needed had the width wrong to start*/
     }
 
 .services-box{/*boxs within the container sizing and styling*/
-    float:left;
-    width:30%;
-    margin:0 1%;
+    float:left;/*using float to align the boxes next to each other*//*also positioning the boxes so they know where their location is supposed to be*/
+    width:30%;/*width of each box*/
+    margin:0 1.6%;/*Boxes were not as centered in the container as i first thought changed from 1% to take up more of the container its contained in*/
     background-color:var(--primary-color);
-    border:1px solid black;
-    border-radius:15%;
+    border:1px solid black;/*border for the boxes*/
+    border-radius:15%;/*rounding the edges of the boxes*/
     padding:20px;
-    box-sizing:border-box;
-    text-align:center;
+    box-sizing:border-box;/*w3schools to include the size of the border within the box allowing for easier sizing this puts the border within the sizing of 30%*/
+    text-align:center;/*centering the text and image*/
     }    
     
 .services-title{/*text within the services box's*/
-    text-align:center;
+    /*redundant already used within the services-box*/
     text-decoration:underline;
-    font-size:1.5rem;
-    margin-top:0;
+    font-size:clamp(1.5em,2vw,2rem);
+    margin-bottom:5%;/*didnt need the rest*/
     }
 
 .services-image img{/*images within the service box's*/
-    width:80%;
-    height:20vh;
-    border-radius:15px;
+    width:80%;/*setting image to max % width of the box containing*/
+    height:20vh;/*setting the height of the image*/
+    border-radius:15px;/*rounding the edges of the images*/
     margin-bottom:2vh;
     }
 
 .servicesbtn{/*btn for services box's*/
     background-color:var(--third-color);
     border:1px solid black;
-    font-size:1rem;
-    color:black;
-    padding:4%;
-    border-radius:15px;
-    text-decoration:none;
+    font-size:clamp(1em,1.3vw,2rem);
+    color:black;/*setting font color to black*/
+    padding:4%;/*padding the border out from the content*/
+    border-radius:15px;/*rounding the border of the btn*/
+    text-decoration:none;/*removing the underline styling from the a tag*/
     }
     
 .servicesbtn:hover{/*hover for the service buttons*/
-    background-color:purple;
+    background-color:purple;/*adding some contrast to the hover*/
+    border: 2px solid white;
+    color:white;/*font color*/
     text-decoration:underline;
-    zoom:1.05;
+    zoom:1.05;/*Previously used in KCFE trying to stylise the hover make it stand out more this zooms to 105% of the original size*/
+              /*In KCFE we used this aswell as transition and transform for buttons*/
+    }
+    
+/****************************************************************/    
+/*Servicing Page*/
+table{/*setting the table borders*/
+    border:1px solid black;
+    border-collapse:collapse;/*collapse the box border on the table so that their is no gap between contents*/
+    }
+    
+.table-position{
+    width:70%;/*setting the width of the table*/
+    margin: 5% auto 5% auto;/*centering the table*/
     }
 
+td, th{
+    width:25%;
+    border:1px solid black;
+    padding:3%;
+    text-align:center;/*centering the text within the table*/
+    }
 
+.servicingbtn{
+    background-color:var(--third-color);
+    border:1px solid black;
+    font-size:clamp(1em,1.3vw,2rem);
+    color:black;
+    padding:1.25%;/*adding padding to the text to push border away*/
+    border-radius:15px;/*rounding the border edges*/
+    text-decoration:none;/*removing the text-decoration added with the a tag*/
+    }
+    
+.servicingbtn:hover{
+    background-color:purple;/*adding the hover color to add some contrast*/
+    border:2px solid white;/*contrasting border*/
+    color:white;/*contrasting the additional background-color added from the hover*/
+    text-decoration:underline;/*adding the underline for hover*/
+    zoom:1.05;/*Previously used in KCFE trying to stylise the hover make it stand out more this zooms to 105% of the original size*/
+    } /*In KCFE we used this aswell as transition and transform for buttons*/
+    
+    
+/****************************************************************/ 
+/*Tires Page*/
+.tires-box{/*boxs within the container sizing and styling*/
+    float:left;
+    width:30%;
+    margin:0 1.6%;/*same size as the service boxs when looking closer noticed they were not centered*/
+    background-color:var(--primary-color);
+    border:1px solid black;
+    border-radius:15%;
+    padding:20px;
+    box-sizing:border-box;/*w3schools to include the size of the border within the box allowing for easier sizing this puts the border within the sizing*/
+    text-align:center;/*centering the content within the boxes*/
+    }
+
+.tires-image img{/*images within the service box's*/
+    width:80%;
+    height:20vh;
+    border-radius:15px;
+    margin-bottom:1vh;
+    }
+    
+.tire-detail{/*space the button down from the test within the tire-boxs*/
+    margin:2% auto 7% auto;/*side margins to center the button*/
+    }
+
+/****************************************************************/
+/*Detailing Page*/
+/****************************************************************/
+
+.detailing-list{
+    width:60%;
+    margin:0% auto;/*side margin to center*/
+    text-align:left;/*overwrite the centering from the other classes. Thought looked tideier than the centering while trying to include a nested list*/
+    padding-bottom:5%;
+    }
+    
+.detailing-box{/*boxs within the container sizing and styling*/
+    float:left;
+    width:30%;
+    margin:0 1.6%;/*same size as the service boxs when looking closer noticed they were not centered*/
+    background-color:var(--primary-color);
+    border:1px solid black;
+    border-radius:15%;
+    padding:20px;
+    box-sizing:border-box;/*w3schools to include the size of the border within the box allowing for easier sizing this puts the border within the sizing*/
+    text-align:center;/*centering the content within the boxes*/
+    }
+    
+.bestValue{/*little header to show the reason to have the red border more advertising*/
+    border:1px solid var(--fourth-color);
+    background-color:var(--fourth-color);
+    color:white;
+    padding:2%;/*padding the border from the content*/
+    width:6vw;/*setting a width for the header*/
+    margin:0 auto 3% auto;/*side margin to center the header*/
+    border-radius:15px;
+    }
+
+.value-box{/*highlight a border for some astetic advertising*/
+    border:4px solid red;/*overwrites the border of the box this is assigned to*/
+    }
+
+.detailing-image img{/*images within the service box's*/
+    width:80%;
+    height:20vh;
+    border-radius:15px;
+    margin-bottom:1vh;
+    }
+    
+/****************************************************************/ 
+/*Contact page*/
+
+.contact-form{/*setting max width of form*/
+    width:100%;
+    height:70vh;
+    margin: 10% auto 10% auto;/*centering the form within the contact page*/
+    }
+
+.contact-area{
+    float:left;
+    width:40%;
+    margin: 0 5% 0 15% ;/*centering the form within the contact page*/
+    }
+
+.address-location{
+    float:left;
+    border:1px solid black;
+    width:20%;
+    margin: 7% 15% 5% 4%;
+    }
+
+.personal-position{/*class used to contain 2 divs that contain 2 inputs for name and email*/
+    width:80%;/*setting the width to 80% of the form*/
+    margin:0 auto;/*tidying up the code and ridding of useless aditional values*/
+    }
+    
+.service-position{/*class used to contain 2 divs that contain inputs for service type and date*/
+    width:80%;/*setting the width to 80% of the form*/
+    margin:0 auto;/*tidying up the code and ridding of useless aditional values*/
+    }
+
+.name-form{/*classes used to position the inputs within the form*/
+    float:left;
+    width:45%;
+    margin-top:3%;
+    margin-right:10%
+    }
+    
+.email-form{/*classes used to position the inputs within the form*/
+    float:left;
+    width:45%;
+    margin-top:3%;
+    }
+    
+.service-form{/*classes used to position the inputs within the form*/
+    float:left;
+    width:45%;
+    margin-top:3%;
+    margin-right:10%;
+    }
+    
+.date-form{/*classes used to position the inputs within the form*/
+    float:left;
+    width:45%;
+    margin-top:3%;
+    }
+
+.customerprev-form{/*setting the width of the fieldset within the main form this contains */
+    width:fit-content;/*setting the width of the fieldset*/
+    margin: 3% auto 0 auto;/*centering the fieldset*/
+    }
+    
+.requests-form{/*struggled to get the box to center when the size of the screen was changed*/
+    width:fit-content;/*used the inspect on google dev tools to show me availble options and happend to find this instead of a set width it fits the content within. changed the others to this aswell*/
+    margin: 3% auto 0 auto;/*used to center the the form*/
+    }
+
+.timing-form{
+    width:fit-content;/*had assigned previous value to this but changed to fit-content when struggling to fix the requests due to the fixed size of the text area*/
+    margin:3% auto 0 auto;
+    }
+    
+.customer-form{
+    width:66%;
+    margin: 3% auto 0 auto;    
+    }
+ 
+.car-details{
+    width:50%;
+    margin:5% auto 5% auto;
+    background-color:var(--primary-color);
+    }
+
+.car-detail-contents{
+    width:fit-content;/*contains the content of the div setting the width*/
+    margin:0 auto;/*centering the contents*/
+    }
+    
+.submitbtn{
+    text-align:center;
+    margin:4% auto 4% auto;
+    }
+
+.form-submit{
+    width:10%;
+    border-radius:15px;
+    padding:.5%;
+    }
+    
+.form-submit:hover{
+    background-color:purple;
+    text-decoration:underline;
+    color:white;
+    zoom:1.05;/*Previously used in KCFE trying to stylise the hover make it stand out more this zooms to 105% of the size*/
+    }
+    
+.address-style{
+    margin:5%;
+    }
+    
+/****************************************************************/ 
 /*Footer*/
-
+/****************************************************************/
+ 
 .footer-outline{/*footer background and outline*/
     background-color:var(--primary-color);
     width:100%;
     padding:15px 25px 15px 25px;
-    box-sizing:border-box;
-    overflow:auto;
+    box-sizing:border-box;/*w3schools to include the size of the border within the box allowing for easier sizing this puts the border within the sizing*/
     }
 
 .footer-text{/*centering the text within the footer*/
-    text-align:center;
+    text-align:center;/*centering the copyright tag*/
     margin:0;
     padding:10px 0 10px 0;
     }
     
 .footerbtn{/*styling and placement of the footer button*/
-    float:right;
+    float:right;/*floating the button right*/
     background-color:var(--third-color);
     border:1px solid black;
     padding:10px 20px;
-    font-size:1rem;
-    color:black;
+    font-size:clamp(0.8rem,1vw,2rem);/*Clamp attempt*/
+    color:black;/*font color set to black to over*/
     border-radius:50px;
     text-decoration:none;
     }
@@ -217,5 +465,5 @@ html{
     background-color:purple;
     text-decoration:underline;
     color:white;
-    zoom:1.05;
+    zoom:1.05;/*Previously used in KCFE trying to stylise the hover make it stand out more this zooms to 105% of the size*/
     }
